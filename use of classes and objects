@@ -1,0 +1,24 @@
+#include<iostream>
+using namespace std;
+
+class example
+{
+private: int a,b;
+{
+public: void read()
+{
+cout<<"Enter a and b:";
+cin>>a>>b:
+}
+void sum()
+{
+cout<<"Sum of"<<a<<"and"<<b<"is"<<a+b;
+}
+};
+int main()
+{
+Example e;
+e.read();
+e.sum();
+return 0;
+}
